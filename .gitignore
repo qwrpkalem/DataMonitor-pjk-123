@@ -1,0 +1,16 @@
+.vs/
+x64/
+x86/
+Debug/
+Release/
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.log
+*.tlog
+*.recipe
+Data_Monitor/vcpkg_installed/
+Data_Monitor/data.json
+Data_Monitor.vcxproj.user
+.claude/
